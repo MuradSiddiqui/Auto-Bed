@@ -21,7 +21,7 @@ export default function Home() {
               transition={{ delay: 0.8, duration: 0.6 }}
               whileHover={{ scale: 1.05, boxShadow: "0 15px 35px rgba(14, 165, 233, 0.4)" }}
               whileTap={{ scale: 0.95 }}
-              className="px-8 py-4 bg-primary-600 text-white rounded-full font-semibold text-lg flex items-center gap-2 hover:bg-primary-700 transition-all duration-300 shadow-lg relative overflow-hidden group"
+              className="px-8 py-4 bg-primary-600 dark:bg-primary-500 text-white rounded-full font-semibold text-lg flex items-center gap-2 hover:bg-primary-700 dark:hover:bg-primary-600 transition-all duration-300 shadow-lg relative overflow-hidden group"
             >
               <span className="relative z-10 flex items-center gap-2">
                 Book a Demo
@@ -43,7 +43,7 @@ export default function Home() {
       </section>
 
       {/* Discover Section with Split Layout */}
-      <section className="py-24 bg-white overflow-hidden border-t border-gray-100">
+      <section className="py-24 bg-white dark:bg-gray-900 overflow-hidden border-t border-gray-100 dark:border-gray-800 transition-colors duration-300">
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-0 items-stretch min-h-[500px] w-full">
           {/* Left Side - Text Content */}
           <motion.div
@@ -51,7 +51,7 @@ export default function Home() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="lg:col-span-3 bg-gray-50 flex items-center p-8 lg:p-12 xl:p-16"
+            className="lg:col-span-3 bg-gray-50 dark:bg-gray-800 flex items-center p-8 lg:p-12 xl:p-16"
           >
             <div className="w-full">
               <motion.h2
@@ -59,7 +59,7 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.2, duration: 0.8 }}
-                className="text-4xl md:text-5xl font-bold text-gray-900 mb-4"
+                className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4"
               >
                 Discover Auto Bed
               </motion.h2>
@@ -68,7 +68,7 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.3, duration: 0.8 }}
-                className="text-2xl text-primary-600 font-semibold mb-6"
+                className="text-2xl text-primary-600 dark:text-primary-400 font-semibold mb-6"
               >
                 Innovative Sleep Solutions
               </motion.h3>
@@ -77,7 +77,7 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.4, duration: 0.8 }}
-                className="text-lg text-gray-600 leading-relaxed max-w-2xl"
+                className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed max-w-2xl"
               >
                 Auto Bed is a smart, Alexa controlled bed that automatically makes itself and adjusts temperature for personalized comfort. Designed for modern living, it brings together technology, luxury, and ease so every day starts better.
               </motion.p>
@@ -104,7 +104,7 @@ export default function Home() {
       </section>
 
       {/* Features Section */}
-      <section className="py-24 bg-gray-50 border-t border-gray-200">
+      <section className="py-24 bg-gray-50 dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700 transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -113,7 +113,7 @@ export default function Home() {
             transition={{ duration: 0.8 }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
               More Time. Less Effort. Better Sleep.
             </h2>
           </motion.div>
@@ -146,7 +146,7 @@ export default function Home() {
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: index * 0.2, duration: 0.8 }}
                 whileHover={{ y: -10, scale: 1.02 }}
-                className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
+                className="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-lg dark:shadow-xl hover:shadow-2xl dark:hover:shadow-2xl transition-all duration-300 group cursor-pointer border border-gray-100 dark:border-gray-700"
               >
                 <motion.div
                   className={`w-16 h-16 rounded-full bg-gradient-to-r ${feature.color} flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}
@@ -155,10 +155,10 @@ export default function Home() {
                 >
                   <feature.icon size={32} className="text-white" />
                 </motion.div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">
+                <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
                   {feature.title}
                 </h3>
-                <p className="text-gray-600 leading-relaxed">
+                <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
                   {feature.description}
                 </p>
               </motion.div>
@@ -168,7 +168,7 @@ export default function Home() {
       </section>
 
       {/* How It Works */}
-      <section className="py-24 bg-white border-t border-gray-100">
+      <section className="py-24 bg-white dark:bg-gray-900 border-t border-gray-100 dark:border-gray-800 transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -177,10 +177,10 @@ export default function Home() {
             transition={{ duration: 0.8 }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
               How It Works
             </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            <p className="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
               Simple, seamless, and smart. Experience the future of sleep in three easy steps.
             </p>
           </motion.div>
@@ -213,16 +213,16 @@ export default function Home() {
                 className="text-center group"
               >
                 <motion.div
-                  className="w-20 h-20 rounded-full bg-primary-600 text-white flex items-center justify-center text-3xl font-bold mx-auto mb-6 group-hover:bg-primary-700 transition-colors duration-300"
+                  className="w-20 h-20 rounded-full bg-primary-600 dark:bg-primary-500 text-white flex items-center justify-center text-3xl font-bold mx-auto mb-6 group-hover:bg-primary-700 dark:group-hover:bg-primary-600 transition-colors duration-300"
                   whileHover={{ rotate: 360, scale: 1.1 }}
                   transition={{ duration: 0.6 }}
                 >
                   {item.step}
                 </motion.div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">
+                <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
                   {item.title}
                 </h3>
-                <p className="text-gray-600 leading-relaxed">
+                <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
                   {item.description}
                 </p>
               </motion.div>
@@ -232,7 +232,7 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-white border-t border-gray-100">
+      <section className="py-24 bg-white dark:bg-gray-900 border-t border-gray-100 dark:border-gray-800 transition-colors duration-300">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -240,10 +240,10 @@ export default function Home() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-6">
               Experience the Future of Sleep
             </h2>
-            <p className="text-xl text-gray-600 mb-8">
+            <p className="text-xl text-gray-600 dark:text-gray-300 mb-8">
               Book a demo today and see how Auto Bed can transform your mornings and nights.
             </p>
             <Link href="/contact">
@@ -254,7 +254,7 @@ export default function Home() {
                 transition={{ delay: 0.2 }}
                 whileHover={{ scale: 1.05, boxShadow: "0 15px 35px rgba(14, 165, 233, 0.4)" }}
                 whileTap={{ scale: 0.95 }}
-                className="px-10 py-5 bg-primary-600 text-white rounded-full font-semibold text-xl hover:bg-primary-700 transition-all duration-300 shadow-lg relative overflow-hidden group"
+                className="px-10 py-5 bg-primary-600 dark:bg-primary-500 text-white rounded-full font-semibold text-xl hover:bg-primary-700 dark:hover:bg-primary-600 transition-all duration-300 shadow-lg relative overflow-hidden group"
               >
                 <span className="relative z-10">Book a Demo Today</span>
                 <motion.span

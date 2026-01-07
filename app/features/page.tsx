@@ -33,7 +33,7 @@ export default function Features() {
       </ImageSection>
 
       {/* Main Features */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-white dark:bg-gray-900 transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
             <motion.div
@@ -45,25 +45,25 @@ export default function Features() {
               <div className="w-20 h-20 rounded-full bg-gradient-to-r from-blue-500 to-blue-600 flex items-center justify-center mb-6">
                 <Bed size={40} className="text-white" />
               </div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">
+              <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-6">
                 Automatic Bed Making
               </h2>
-              <p className="text-lg text-gray-600 mb-4 leading-relaxed">
+              <p className="text-lg text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">
                 Wake up to a perfectly made bed every single morning. Our patented air circulation system 
                 automatically fluffs and arranges your comforter with precision. Simply say "Alexa, make my bed" 
                 or use the app, and watch as your bed transforms before your eyes.
               </p>
-              <ul className="space-y-3 text-gray-600">
+              <ul className="space-y-3 text-gray-600 dark:text-gray-300">
                 <li className="flex items-start">
-                  <span className="text-primary-600 mr-2">✓</span>
+                  <span className="text-primary-600 dark:text-primary-400 mr-2">✓</span>
                   <span>One-touch or voice-activated bed making</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-primary-600 mr-2">✓</span>
+                  <span className="text-primary-600 dark:text-primary-400 mr-2">✓</span>
                   <span>Works with your existing bedding</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-primary-600 mr-2">✓</span>
+                  <span className="text-primary-600 dark:text-primary-400 mr-2">✓</span>
                   <span>Quiet operation - won't disturb your sleep</span>
                 </li>
               </ul>
@@ -89,7 +89,7 @@ export default function Features() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="order-2 lg:order-1 relative h-[500px] rounded-2xl overflow-hidden shadow-2xl bg-white flex items-center justify-center"
+              className="order-2 lg:order-1 relative h-[500px] rounded-2xl overflow-hidden shadow-2xl bg-white dark:bg-gray-800 flex items-center justify-center"
             >
               <Image
                 src="/images/dual-zone.jpg"
@@ -110,25 +110,25 @@ export default function Features() {
               <div className="w-20 h-20 rounded-full bg-gradient-to-r from-orange-500 to-red-500 flex items-center justify-center mb-6">
                 <Thermometer size={40} className="text-white" />
               </div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">
+              <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-6">
                 Dual Zone Temperature Control
               </h2>
-              <p className="text-lg text-gray-600 mb-4 leading-relaxed">
+              <p className="text-lg text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">
                 No more blanket wars! Each side of the bed has independent temperature control. Heat your side 
                 to cozy warmth while your partner stays cool. Our intelligent system uses circulating air to 
                 maintain your perfect sleep temperature all night long.
               </p>
-              <ul className="space-y-3 text-gray-600">
+              <ul className="space-y-3 text-gray-600 dark:text-gray-300">
                 <li className="flex items-start">
-                  <span className="text-primary-600 mr-2">✓</span>
+                  <span className="text-primary-600 dark:text-primary-400 mr-2">✓</span>
                   <span>5 levels of heating for personalized warmth</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-primary-600 mr-2">✓</span>
+                  <span className="text-primary-600 dark:text-primary-400 mr-2">✓</span>
                   <span>Cooling feature using evaporation technology</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-primary-600 mr-2">✓</span>
+                  <span className="text-primary-600 dark:text-primary-400 mr-2">✓</span>
                   <span>Independent control for each side</span>
                 </li>
               </ul>
@@ -145,25 +145,25 @@ export default function Features() {
               <div className="w-20 h-20 rounded-full bg-gradient-to-r from-purple-500 to-pink-500 flex items-center justify-center mb-6">
                 <Sparkles size={40} className="text-white" />
               </div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">
+              <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-6">
                 Alexa Voice Control
               </h2>
-              <p className="text-lg text-gray-600 mb-4 leading-relaxed">
+              <p className="text-lg text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">
                 Control your bed with simple voice commands. Whether you're getting ready for bed or waking up, 
                 Alexa makes everything effortless. "Alexa, make my bed now" or "Alexa, set temperature to 72 degrees" 
                 - it's that simple.
               </p>
-              <ul className="space-y-3 text-gray-600">
+              <ul className="space-y-3 text-gray-600 dark:text-gray-300">
                 <li className="flex items-start">
-                  <span className="text-primary-600 mr-2">✓</span>
+                  <span className="text-primary-600 dark:text-primary-400 mr-2">✓</span>
                   <span>Full Alexa integration</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-primary-600 mr-2">✓</span>
+                  <span className="text-primary-600 dark:text-primary-400 mr-2">✓</span>
                   <span>Mobile app for iOS and Android</span>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-primary-600 mr-2">✓</span>
+                  <span className="text-primary-600 dark:text-primary-400 mr-2">✓</span>
                   <span>Schedule automatic bed making</span>
                 </li>
               </ul>
@@ -188,7 +188,7 @@ export default function Features() {
       </section>
 
       {/* Additional Features Grid */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-gray-50 dark:bg-gray-800 transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -197,7 +197,7 @@ export default function Features() {
             transition={{ duration: 0.8 }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
               More Amazing Features
             </h2>
           </motion.div>
@@ -252,15 +252,15 @@ export default function Features() {
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1, duration: 0.8 }}
                 whileHover={{ y: -10 }}
-                className="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-shadow"
+                className="bg-white dark:bg-gray-900 p-6 rounded-2xl shadow-lg dark:shadow-xl hover:shadow-xl transition-shadow border border-gray-100 dark:border-gray-700"
               >
-                <div className="w-14 h-14 rounded-full bg-primary-100 flex items-center justify-center mb-4">
-                  <feature.icon size={24} className="text-primary-600" />
+                <div className="w-14 h-14 rounded-full bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center mb-4">
+                  <feature.icon size={24} className="text-primary-600 dark:text-primary-400" />
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-3">
+                <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-3">
                   {feature.title}
                 </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
+                <p className="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
                   {feature.description}
                 </p>
               </motion.div>
@@ -286,7 +286,7 @@ export default function Features() {
             </p>
             <Link
               href="/contact"
-              className="inline-block px-10 py-5 bg-white text-primary-600 rounded-full font-semibold text-xl hover:bg-gray-100 transition-colors shadow-lg"
+              className="inline-block px-10 py-5 bg-white dark:bg-gray-800 text-primary-600 dark:text-primary-400 rounded-full font-semibold text-xl hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors shadow-lg"
             >
               Book a Demo
             </Link>

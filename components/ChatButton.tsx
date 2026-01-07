@@ -58,7 +58,7 @@ export default function ChatButton() {
         whileHover={{ scale: 1.1 }}
         whileTap={{ scale: 0.9 }}
         onClick={toggleChat}
-        className="fixed bottom-8 left-8 z-50 p-4 bg-primary-600 text-white rounded-full shadow-lg hover:bg-primary-700 transition-colors focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 flex items-center justify-center"
+        className="fixed bottom-8 left-8 z-50 p-4 bg-primary-600 dark:bg-primary-500 text-white rounded-full shadow-lg hover:bg-primary-700 dark:hover:bg-primary-600 transition-colors focus:outline-none focus:ring-2 focus:ring-primary-500 dark:focus:ring-primary-400 focus:ring-offset-2 dark:focus:ring-offset-gray-900 flex items-center justify-center"
         aria-label="Chat with us"
       >
         {isOpen ? <X size={24} /> : <MessageCircle size={24} />}
@@ -71,17 +71,17 @@ export default function ChatButton() {
             initial={{ opacity: 0, y: 20, scale: 0.9 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.9 }}
-            className="fixed bottom-24 left-8 z-50 w-96 h-[500px] bg-white rounded-2xl shadow-2xl border border-gray-200 flex flex-col overflow-hidden"
+            className="fixed bottom-24 left-8 z-50 w-96 h-[500px] bg-white dark:bg-gray-800 rounded-2xl shadow-2xl border border-gray-200 dark:border-gray-700 flex flex-col overflow-hidden"
           >
             {/* Chat Header */}
-            <div className="bg-primary-600 text-white p-4 flex items-center justify-between">
+            <div className="bg-primary-600 dark:bg-primary-500 text-white p-4 flex items-center justify-between">
               <div>
                 <h3 className="font-semibold text-lg">Chat with Us</h3>
-                <p className="text-sm text-primary-100">We're here to help!</p>
+                <p className="text-sm text-primary-100 dark:text-primary-200">We're here to help!</p>
               </div>
               <button
                 onClick={toggleChat}
-                className="text-white hover:text-gray-200 transition-colors"
+                className="text-white hover:text-gray-200 dark:hover:text-gray-300 transition-colors"
                 aria-label="Close chat"
               >
                 <X size={20} />
@@ -89,7 +89,7 @@ export default function ChatButton() {
             </div>
 
             {/* Chat Messages Area */}
-            <div className="flex-1 p-4 overflow-y-auto bg-gray-50">
+            <div className="flex-1 p-4 overflow-y-auto bg-gray-50 dark:bg-gray-900">
               <div className="space-y-4">
                 {messages.map((msg) => (
                   <div
@@ -107,13 +107,13 @@ export default function ChatButton() {
                       <div
                         className={`rounded-lg p-3 shadow-sm max-w-[80%] ${
                           msg.sender === "user"
-                            ? "bg-primary-600 text-white"
-                            : "bg-white text-gray-700"
+                            ? "bg-primary-600 dark:bg-primary-500 text-white"
+                            : "bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200"
                         }`}
                       >
                         <p className="text-sm">{msg.text}</p>
                       </div>
-                      <p className={`text-xs text-gray-500 mt-1 ${msg.sender === "user" ? "text-right" : ""}`}>
+                      <p className={`text-xs text-gray-500 dark:text-gray-400 mt-1 ${msg.sender === "user" ? "text-right" : ""}`}>
                         {msg.timestamp}
                       </p>
                     </div>
@@ -125,11 +125,11 @@ export default function ChatButton() {
                       <span className="text-white text-xs font-bold">AB</span>
                     </div>
                     <div className="flex-1">
-                      <div className="bg-white rounded-lg p-3 shadow-sm">
+                      <div className="bg-white dark:bg-gray-800 rounded-lg p-3 shadow-sm">
                         <div className="flex space-x-1">
-                          <div className="w-2 h-2 bg-gray-400 rounded-full animate-bounce"></div>
-                          <div className="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style={{ animationDelay: "0.2s" }}></div>
-                          <div className="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style={{ animationDelay: "0.4s" }}></div>
+                          <div className="w-2 h-2 bg-gray-400 dark:bg-gray-500 rounded-full animate-bounce"></div>
+                          <div className="w-2 h-2 bg-gray-400 dark:bg-gray-500 rounded-full animate-bounce" style={{ animationDelay: "0.2s" }}></div>
+                          <div className="w-2 h-2 bg-gray-400 dark:bg-gray-500 rounded-full animate-bounce" style={{ animationDelay: "0.4s" }}></div>
                         </div>
                       </div>
                     </div>
@@ -139,26 +139,26 @@ export default function ChatButton() {
             </div>
 
             {/* Chat Input */}
-            <div className="p-4 border-t border-gray-200 bg-white">
+            <div className="p-4 border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800">
               <form onSubmit={handleSendMessage} className="flex space-x-2">
                 <input
                   type="text"
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder="Type your message..."
-                  className="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none text-sm text-gray-900 bg-white"
+                  className="flex-1 px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary-500 dark:focus:ring-primary-400 focus:border-transparent outline-none text-sm text-gray-900 dark:text-gray-100 bg-white dark:bg-gray-700 placeholder-gray-500 dark:placeholder-gray-400"
                   disabled={isSending}
                 />
                 <button
                   type="submit"
                   disabled={isSending || !message.trim()}
-                  className="px-4 py-2 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="px-4 py-2 bg-primary-600 dark:bg-primary-500 text-white rounded-lg hover:bg-primary-700 dark:hover:bg-primary-600 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                   aria-label="Send message"
                 >
                   <Send size={20} />
                 </button>
               </form>
-              <p className="text-xs text-gray-500 mt-2 text-center">
+              <p className="text-xs text-gray-500 dark:text-gray-400 mt-2 text-center">
                 Typically replies within a few minutes
               </p>
             </div>

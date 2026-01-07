@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import BackToTop from "@/components/BackToTop";
 import ChatButton from "@/components/ChatButton";
+import { ThemeProvider } from "@/components/ThemeProvider";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -19,13 +20,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body className={inter.className}>
-        <Navbar />
-        <main className="min-h-screen">{children}</main>
-        <Footer />
-        <BackToTop />
-        <ChatButton />
+        <ThemeProvider>
+          <Navbar />
+          <main className="min-h-screen bg-white dark:bg-gray-900 transition-colors duration-300">{children}</main>
+          <Footer />
+          <BackToTop />
+          <ChatButton />
+        </ThemeProvider>
       </body>
     </html>
   );

@@ -60,7 +60,7 @@ export default function Contact() {
       </ImageSection>
 
       {/* Contact Section */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-white dark:bg-gray-900 transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Form */}
@@ -70,16 +70,16 @@ export default function Contact() {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <h2 className="text-3xl font-bold text-gray-900 mb-6">
+              <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-6">
                 Drop us a line!
               </h2>
               {submitted ? (
                 <motion.div
                   initial={{ opacity: 0, scale: 0.9 }}
                   animate={{ opacity: 1, scale: 1 }}
-                  className="bg-green-50 border border-green-200 rounded-lg p-6 mb-6"
+                  className="bg-green-50 dark:bg-green-900/30 border border-green-200 dark:border-green-800 rounded-lg p-6 mb-6"
                 >
-                  <p className="text-green-800 font-semibold">
+                  <p className="text-green-800 dark:text-green-200 font-semibold">
                     Thank you for your message! We'll get back to you soon.
                   </p>
                 </motion.div>
@@ -88,7 +88,7 @@ export default function Contact() {
                 <div>
                   <label
                     htmlFor="name"
-                    className="block text-sm font-medium text-gray-700 mb-2"
+                    className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
                   >
                     Name
                   </label>
@@ -99,14 +99,14 @@ export default function Contact() {
                     value={formData.name}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition-all text-gray-900 bg-white"
+                    className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary-500 dark:focus:ring-primary-400 focus:border-transparent outline-none transition-all text-gray-900 dark:text-gray-100 bg-white dark:bg-gray-800 placeholder-gray-500 dark:placeholder-gray-400"
                     placeholder="Your name"
                   />
                 </div>
                 <div>
                   <label
                     htmlFor="email"
-                    className="block text-sm font-medium text-gray-700 mb-2"
+                    className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
                   >
                     Email <span className="text-red-500">*</span>
                   </label>
@@ -117,14 +117,14 @@ export default function Contact() {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition-all text-gray-900 bg-white"
+                    className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary-500 dark:focus:ring-primary-400 focus:border-transparent outline-none transition-all text-gray-900 dark:text-gray-100 bg-white dark:bg-gray-800 placeholder-gray-500 dark:placeholder-gray-400"
                     placeholder="your.email@example.com"
                   />
                 </div>
                 <div>
                   <label
                     htmlFor="message"
-                    className="block text-sm font-medium text-gray-700 mb-2"
+                    className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
                   >
                     Message
                   </label>
@@ -135,7 +135,7 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     rows={6}
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition-all resize-none text-gray-900 bg-white"
+                    className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary-500 dark:focus:ring-primary-400 focus:border-transparent outline-none transition-all resize-none text-gray-900 dark:text-gray-100 bg-white dark:bg-gray-800 placeholder-gray-500 dark:placeholder-gray-400"
                     placeholder="Tell us about your needs..."
                   />
                 </div>
@@ -144,7 +144,7 @@ export default function Contact() {
                   disabled={isSubmitting}
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
-                  className="w-full px-8 py-4 bg-primary-600 text-white rounded-full font-semibold text-lg flex items-center justify-center gap-2 hover:bg-primary-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="w-full px-8 py-4 bg-primary-600 dark:bg-primary-500 text-white rounded-full font-semibold text-lg flex items-center justify-center gap-2 hover:bg-primary-700 dark:hover:bg-primary-600 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {isSubmitting ? (
                     <>
@@ -158,7 +158,7 @@ export default function Contact() {
                     </>
                   )}
                 </motion.button>
-                <p className="text-xs text-gray-500 text-center">
+                <p className="text-xs text-gray-500 dark:text-gray-400 text-center">
                 </p>
               </form>
             </motion.div>
@@ -172,52 +172,52 @@ export default function Contact() {
               className="space-y-8"
             >
               <div>
-                <h2 className="text-3xl font-bold text-gray-900 mb-6">
+                <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-6">
                   Experience the future of sleep
                 </h2>
-                <p className="text-lg text-gray-600 mb-8">
+                <p className="text-lg text-gray-600 dark:text-gray-300 mb-8">
                   Book a Demo Today and see how Auto Bed can transform your sleep experience.
                 </p>
                 <motion.a
                   href="mailto:info@autobed.com?subject=Demo Request"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className="inline-block px-8 py-4 bg-primary-600 text-white rounded-full font-semibold text-lg hover:bg-primary-700 transition-colors shadow-lg"
+                  className="inline-block px-8 py-4 bg-primary-600 dark:bg-primary-500 text-white rounded-full font-semibold text-lg hover:bg-primary-700 dark:hover:bg-primary-600 transition-colors shadow-lg"
                 >
                   Book a Demo Today
                 </motion.a>
               </div>
 
-              <div className="bg-gray-50 rounded-2xl p-8 space-y-6">
+              <div className="bg-gray-50 dark:bg-gray-800 rounded-2xl p-8 space-y-6">
                 <div>
-                  <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                  <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
                     Auto Bed
                   </h3>
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-12 h-12 rounded-full bg-primary-100 flex items-center justify-center flex-shrink-0">
-                    <MapPin size={20} className="text-primary-600" />
+                  <div className="w-12 h-12 rounded-full bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center flex-shrink-0">
+                    <MapPin size={20} className="text-primary-600 dark:text-primary-400" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-gray-900 mb-1">
+                    <h4 className="font-semibold text-gray-900 dark:text-white mb-1">
                       Address
                     </h4>
-                    <p className="text-gray-600">Karachi, Pakistan</p>
+                    <p className="text-gray-600 dark:text-gray-300">Karachi, Pakistan</p>
                   </div>
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-12 h-12 rounded-full bg-primary-100 flex items-center justify-center flex-shrink-0">
-                    <Phone size={20} className="text-primary-600" />
+                  <div className="w-12 h-12 rounded-full bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center flex-shrink-0">
+                    <Phone size={20} className="text-primary-600 dark:text-primary-400" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-gray-900 mb-1">
+                    <h4 className="font-semibold text-gray-900 dark:text-white mb-1">
                       Phone
                     </h4>
                     <a
                       href="tel:+92344534585"
-                      className="text-primary-600 hover:text-primary-700 transition-colors"
+                      className="text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-500 transition-colors"
                     >
                       +92 344 534585
                     </a>
@@ -225,16 +225,16 @@ export default function Contact() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-12 h-12 rounded-full bg-primary-100 flex items-center justify-center flex-shrink-0">
-                    <Mail size={20} className="text-primary-600" />
+                  <div className="w-12 h-12 rounded-full bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center flex-shrink-0">
+                    <Mail size={20} className="text-primary-600 dark:text-primary-400" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-gray-900 mb-1">
+                    <h4 className="font-semibold text-gray-900 dark:text-white mb-1">
                       Email
                     </h4>
                     <a
                       href="mailto:info@autobed.com"
-                      className="text-primary-600 hover:text-primary-700 transition-colors"
+                      className="text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-500 transition-colors"
                     >
                       info@autobed.com
                     </a>
@@ -242,38 +242,38 @@ export default function Contact() {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="w-12 h-12 rounded-full bg-primary-100 flex items-center justify-center flex-shrink-0">
-                    <Clock size={20} className="text-primary-600" />
+                  <div className="w-12 h-12 rounded-full bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center flex-shrink-0">
+                    <Clock size={20} className="text-primary-600 dark:text-primary-400" />
                   </div>
                   <div className="flex-1">
-                    <h4 className="font-semibold text-gray-900 mb-3">Hours</h4>
-                    <div className="space-y-1.5 text-gray-600 text-sm">
+                    <h4 className="font-semibold text-gray-900 dark:text-white mb-3">Hours</h4>
+                    <div className="space-y-1.5 text-gray-600 dark:text-gray-300 text-sm">
                       <div className="flex justify-between items-center">
-                        <span className="font-medium">Mon:</span>
+                        <span className="font-medium">Monday:</span>
                         <span>09:00 am – 05:00 pm</span>
                       </div>
                       <div className="flex justify-between items-center">
-                        <span className="font-medium">Tue:</span>
+                        <span className="font-medium">Tuesday:</span>
                         <span>09:00 am – 05:00 pm</span>
                       </div>
                       <div className="flex justify-between items-center">
-                        <span className="font-bold text-gray-900">Wed:</span>
-                        <span className="font-bold text-gray-900">09:00 am – 05:00 pm</span>
+                        <span className="font-bold text-gray-900 dark:text-white">Wednesday:</span>
+                        <span className="font-bold text-gray-900 dark:text-white">09:00 am – 05:00 pm</span>
                       </div>
                       <div className="flex justify-between items-center">
-                        <span className="font-medium">Thu:</span>
+                        <span className="font-medium">Thursday:</span>
                         <span>09:00 am – 05:00 pm</span>
                       </div>
                       <div className="flex justify-between items-center">
-                        <span className="font-medium">Fri:</span>
+                        <span className="font-medium">Friday:</span>
                         <span>09:00 am – 05:00 pm</span>
                       </div>
                       <div className="flex justify-between items-center">
-                        <span className="font-medium">Sat:</span>
+                        <span className="font-medium">Saturday:</span>
                         <span>Closed</span>
                       </div>
                       <div className="flex justify-between items-center">
-                        <span className="font-medium">Sun:</span>
+                        <span className="font-medium">Sunday:</span>
                         <span>Closed</span>
                       </div>
                     </div>
@@ -286,14 +286,14 @@ export default function Contact() {
       </section>
 
       {/* Map Section */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-gray-50 dark:bg-gray-800 transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="bg-white rounded-2xl shadow-lg overflow-hidden"
+            className="bg-white dark:bg-gray-900 rounded-2xl shadow-lg overflow-hidden"
           >
             <div className="h-[400px] w-full">
               <iframe

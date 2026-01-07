@@ -32,7 +32,7 @@ export default function About() {
       </ImageSection>
 
       {/* Story Section */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-white dark:bg-gray-900 transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div
@@ -41,21 +41,21 @@ export default function About() {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">
+              <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-6">
                 Our Story
               </h2>
-              <p className="text-lg text-gray-600 mb-4 leading-relaxed">
+              <p className="text-lg text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">
                 Auto Bed was born from a simple idea: what if your bed could take care of itself? 
                 Founded in Karachi, Pakistan, we set out to create a solution that combines cutting-edge 
                 technology with everyday convenience.
               </p>
-              <p className="text-lg text-gray-600 mb-4 leading-relaxed">
+              <p className="text-lg text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">
                 After years of research and development, we've created a smart bed system that not only 
                 makes itself automatically but also provides personalized temperature control for the perfect 
                 night's sleep. Our mission is to give you more time for what matters most while ensuring 
                 you wake up refreshed and ready to take on the day.
               </p>
-              <p className="text-lg text-gray-600 leading-relaxed">
+              <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
                 Today, Auto Bed is transforming bedrooms across the globe, bringing luxury, convenience, 
                 and better sleep to families everywhere.
               </p>
@@ -79,7 +79,7 @@ export default function About() {
       </section>
 
       {/* Mission & Values */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-gray-50 dark:bg-gray-800 transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -88,7 +88,7 @@ export default function About() {
             transition={{ duration: 0.8 }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
               Our Mission & Values
             </h2>
           </motion.div>
@@ -123,15 +123,15 @@ export default function About() {
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1, duration: 0.8 }}
                 whileHover={{ y: -10 }}
-                className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow"
+                className="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-lg dark:shadow-xl hover:shadow-xl transition-shadow border border-gray-100 dark:border-gray-700"
               >
-                <div className="w-16 h-16 rounded-full bg-primary-100 flex items-center justify-center mb-6">
-                  <value.icon size={32} className="text-primary-600" />
+                <div className="w-16 h-16 rounded-full bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center mb-6">
+                  <value.icon size={32} className="text-primary-600 dark:text-primary-400" />
                 </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">
+                <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
                   {value.title}
                 </h3>
-                <p className="text-gray-600 leading-relaxed">
+                <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
                   {value.description}
                 </p>
               </motion.div>
@@ -157,7 +157,7 @@ export default function About() {
             </p>
             <Link
               href="/contact"
-              className="inline-block px-10 py-5 bg-white text-primary-600 rounded-full font-semibold text-xl hover:bg-gray-100 transition-colors shadow-lg"
+              className="inline-block px-10 py-5 bg-white dark:bg-gray-800 text-primary-600 dark:text-primary-400 rounded-full font-semibold text-xl hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors shadow-lg"
             >
               Get Started Today
             </Link>
